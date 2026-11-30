@@ -6,7 +6,7 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 15:00:46 by balsaray          #+#    #+#             */
-/*   Updated: 2026/11/23 15:02:54 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/11/30 14:26:34 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,6 +77,15 @@ void	select_strategy(int strategy, t_list **a, t_list **b)
 		chunk_based(a, b);
 	else if (strategy == COMPLEX)
 		chunk_based(a, b);
-	else if (strategy == ADAPTIVE)
-		chunk_based(a, b);
+}
+
+int	adaptive_flags(int strategy, double disorder)
+{
+	if (strategy != ADAPTIVE)
+		return (strategy);
+	else if (disorder < 0.2)
+		return (SIMPLE);
+	else if (disorder >= 0.2 && disorder < 0.5)
+		return (MEDIUM);
+	return (COMPLEX);
 }

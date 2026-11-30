@@ -6,19 +6,17 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 14:43:43 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/11/22 21:02:20 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/11/30 14:17:57 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	input_val(int argc, char **argv, t_list **a, int *strategy)
+int	input_val(int argc, char **argv, t_list **a, int *flags)
 {
-	int	bench;
 	int	start;
 
-	bench = 0;
-	start = read_flag(argc, argv, strategy, &bench);
+	start = read_flag(argc, argv, &flags[0], &flags[1]);
 	if (start == -1)
 	{
 		write(2, "Error\n", 6);
@@ -35,28 +33,43 @@ int	input_val(int argc, char **argv, t_list **a, int *strategy)
 	return (1);
 }
 
+void	sorting(t_list **a, t_list **b, int *flags)
+{
+	double	disorder;
+	int adaptive_strategy;
+
+	disorder = compute_disorder(*a);
+	adaptive_strategy= adaptive_flags(flags[0], disorder);
+	if (!is_sorted(*a))
+	{
+		rank_list(*a);
+		select_strategy(adaptive_strategy, a, b);
+	}
+	if (flags[1] == 1)
+	{
+		print_bench(disorder, flags[0], adaptive_strategy);
+	}
+}
+
 int	main(int argc, char **argv)
 {
 	t_list	*a;
 	t_list	*b;
-	int		strategy;
+	int		flags[2];
 	int		valid;
 
 	a = NULL;
 	b = NULL;
 	if (argc < 2)
 		return (0);
-	strategy = 0;
-	valid = input_val(argc, argv, &a, &strategy);
+	flags[0] = 0;
+	flags[1] = 0;
+	valid = input_val(argc, argv, &a, flags);
 	if (valid == -1)
 		return (1);
 	if (valid == 0)
 		return (0);
-	if (!is_sorted(a))
-	{
-		rank_list(a);
-		select_strategy(strategy, &a, &b);
-	}
+	sorting(&a, &b, flags);
 	stack_free(&a);
 	stack_free(&b);
 	return (0);

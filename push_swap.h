@@ -6,7 +6,7 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 11:24:19 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/11/23 15:03:25 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/11/30 14:17:46 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,5 +58,7 @@ int		read_flag(int argc, char **argv, int *strategy, int *bench);
 void	select_strategy(int strategy, t_list **a, t_list **b);
 void	sort_2nodes(t_list **a);
 void	sort_3nodes(t_list **a);
-
+int		count_total(void);
+void	print_bench(double disorder, int strategy, int flag);
+int	adaptive_flags(int strategy, double disorder);
 #endif
