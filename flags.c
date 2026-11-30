@@ -6,7 +6,7 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 15:00:46 by balsaray          #+#    #+#             */
-/*   Updated: 2026/11/22 21:01:39 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/11/30 15:05:31 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ int	get_flag(char *flag)
 	else
 		return (-1);
 }
+
 int	save_flag(int flag, int *strategy, int *bench)
 {
 	if (flag == BENCH)
@@ -43,6 +44,7 @@ int	save_flag(int flag, int *strategy, int *bench)
 	}
 	return (0);
 }
+
 int	read_flag(int argc, char **argv, int *strategy, int *bench)
 {
 	int	i;
@@ -65,12 +67,27 @@ int	read_flag(int argc, char **argv, int *strategy, int *bench)
 
 void	select_strategy(int strategy, t_list **a, t_list **b)
 {
-	if (strategy == SIMPLE)
+	if (ft_lstsize(*a) == 2)
+		sort_2nodes(a);
+	else if (ft_lstsize(*a) == 3)
+		sort_3nodes(a);
+	else if (ft_lstsize(*a) <= 5)
+		selction_sort(a, b);
+	else if (strategy == SIMPLE)
 		selction_sort(a, b);
 	else if (strategy == MEDIUM)
 		chunk_based(a, b);
 	else if (strategy == COMPLEX)
 		chunk_based(a, b);
-	else if (strategy == ADAPTIVE)
-		chunk_based(a, b);
+}
+
+int	adaptive_flags(int strategy, double disorder)
+{
+	if (strategy != ADAPTIVE)
+		return (strategy);
+	else if (disorder < 0.2)
+		return (SIMPLE);
+	else if (disorder >= 0.2 && disorder < 0.5)
+		return (MEDIUM);
+	return (COMPLEX);
 }
