@@ -60,5 +60,5 @@ void	sort_2nodes(t_list **a);
 void	sort_3nodes(t_list **a);
 int		count_total(void);
 void	print_bench(double disorder, int strategy, int flag);
-int	adaptive_flags(int strategy, double disorder);
+int		adaptive_flags(int strategy, double disorder);
 #endif

@@ -36,10 +36,10 @@ int	input_val(int argc, char **argv, t_list **a, int *flags)
 void	sorting(t_list **a, t_list **b, int *flags)
 {
 	double	disorder;
-	int adaptive_strategy;
+	int		adaptive_strategy;
 
 	disorder = compute_disorder(*a);
-	adaptive_strategy= adaptive_flags(flags[0], disorder);
+	adaptive_strategy = adaptive_flags(flags[0], disorder);
 	if (!is_sorted(*a))
 	{
 		rank_list(*a);

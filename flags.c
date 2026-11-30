@@ -6,7 +6,7 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 15:00:46 by balsaray          #+#    #+#             */
-/*   Updated: 2026/11/30 14:26:34 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/11/30 15:05:31 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ int	get_flag(char *flag)
 	else
 		return (-1);
 }
+
 int	save_flag(int flag, int *strategy, int *bench)
 {
 	if (flag == BENCH)
@@ -43,6 +44,7 @@ int	save_flag(int flag, int *strategy, int *bench)
 	}
 	return (0);
 }
+
 int	read_flag(int argc, char **argv, int *strategy, int *bench)
 {
 	int	i;
