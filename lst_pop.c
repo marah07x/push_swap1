@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   lst_pop.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 11:24:26 by marsaleh          #+#    #+#             */
 /*   Updated: 2026/11/23 10:53:21 by balsaray         ###   ########.fr       */

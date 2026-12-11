@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   operations_count.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 13:55:29 by balsaray          #+#    #+#             */
 /*   Updated: 2026/11/30 12:39:45 by balsaray         ###   ########.fr       */

@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 14:43:43 by marsaleh          #+#    #+#             */
 /*   Updated: 2026/11/30 14:17:57 by balsaray         ###   ########.fr       */

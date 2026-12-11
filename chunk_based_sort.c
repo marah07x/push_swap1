@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   chunk_based_sort.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 12:17:39 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/12/09 13:16:05 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/11 14:45:13 by marsaleh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -79,7 +79,7 @@ void	chunk_based(t_list **a, t_list **b)
 		}
 		else if ((*a)->index <= index + chunk_size)
 		{
-			pb(a, b);
+			pb(a, b );
 			index++;
 		}
 		else

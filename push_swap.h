@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 11:24:19 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/11/30 14:17:46 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/11 16:33:33 by marsaleh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,9 +56,15 @@ void	rank_list(t_list *a);
 int		is_sorted(t_list *a);
 int		read_flag(int argc, char **argv, int *strategy, int *bench);
 void	select_strategy(int strategy, t_list **a, t_list **b);
+void	sort_small_b(t_list **a, t_list **b, int size);
+void    sort_the_b_stack(t_list **a, t_list **b, int num_in_b);
+void    quick_a(t_list **a, t_list **b, int size);
+void    sort_only_top_a(t_list **a, t_list **b);
+void    sort_only_top_b(t_list **a, t_list **b);
+void    sort_small_b(t_list **a, t_list **b, int size);
+void    sort_small_a(t_list **a, int size);
+void    fix_rotate_b(t_list **b, int num_rotated, int size);
+void    fix_rotate_a(t_list **a, int num_rotated, int size);
+int     is_sorted_n(t_list *lst, int n);
 void	sort_2nodes(t_list **a);
-void	sort_3nodes(t_list **a);
-int		count_total(void);
-void	print_bench(double disorder, int strategy, int flag);
-int		adaptive_flags(int strategy, double disorder);
 #endif
