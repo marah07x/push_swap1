@@ -22,22 +22,30 @@ static int	sqr(int n)
 	return (sqr - 1);
 }
 
-static void	sort_back_to_a(t_list **a, t_list **b)
+int	find_max(t_list *b, int size)
 {
-	int		size;
 	t_list	*current;
 	int		position;
+
+	position = 0;
+	current = b;
+	while (current->index != size - 1)
+	{
+		current = current->next;
+		position++;
+	}
+	return (position);
+}
+
+static void	sort_back_to_a(t_list **a, t_list **b)
+{
+	int	size;
+	int	position;
 
 	while (*b)
 	{
 		size = ft_lstsize(*b);
-		position = 0;
-		current = *b;
-		while (current->index != size - 1)
-		{
-			current = current->next;
-			position++;
-		}
+		position = find_max(*b, size);
 		if (position <= size / 2)
 		{
 			while (position-- > 0)
