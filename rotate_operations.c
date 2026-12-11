@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   rotate_operations.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/15 21:06:17 by balsaray          #+#    #+#             */
-/*   Updated: 2026/11/17 14:15:32 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/11 14:36:27 by marsaleh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

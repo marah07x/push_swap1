@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   value_checks.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 13:00:28 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/11/16 10:40:55 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/02 12:49:22 by marsaleh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ int	is_num(char *input)
 			return (0);
 		i++;
 	}
-	return (1);
+	return (1);	
 }
 
 int	is_duplicate(t_list *a, int value)

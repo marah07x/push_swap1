@@ -1,6 +1,4 @@
 /* ************************************************************************** */
-/*                                                                            */
-<<<<<<< Updated upstream
 /*                                                        :::      ::::::::   */
 /*   selection_sort.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
@@ -8,16 +6,6 @@
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 12:36:47 by marsaleh          #+#    #+#             */
 /*   Updated: 2026/11/22 14:57:23 by balsaray         ###   ########.fr       */
-=======
-/*                                                       :::      ::::::::    */
-/*   selection_sort.c                                  :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: marsaleh <marsaleh@student.42amman.com>   #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/16 12:36:47 by marsaleh         #+#    #+#              */
-/*   Updated: 2026/11/19 13:19:07 by marsaleh        ###   ########.fr        */
->>>>>>> Stashed changes
-/*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
@@ -26,7 +14,7 @@ int	is_sorted(t_list *a)
 {
 	while (a && a->next)
 	{
-		if (*(int *)a->content > *(int *)a->next->content)
+		if (*(int *) a->content > *(int *) a->next->content)
 			return (0);
 		a = a->next;
 	}

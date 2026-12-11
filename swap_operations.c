@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   swap_operations.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/15 20:12:04 by balsaray          #+#    #+#             */
-/*   Updated: 2026/11/17 14:15:07 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/11 17:12:37 by marsaleh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,15 +16,19 @@ void	swap(t_list *head)
 {
 	t_list	*one;
 	t_list	*two;
-	void	*temp;
+	void	*tempcon;
+	int 	tempind;
 
 	if (!head || !head->next)
 		return ;
 	one = head;
 	two = one->next;
-	temp = one->content;
+	tempcon = one->content;
+	tempind = one->index;
 	one->content = two->content;
-	two->content = temp;
+	one->index = two ->index;
+	two->content = tempcon;
+	two->index = tempind;
 }
 
 void	sa(t_list *a)
