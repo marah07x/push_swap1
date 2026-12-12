@@ -3,15 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   quick_sort_small_a.c                               :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 15:47:23 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/12/11 15:47:23 by marsaleh         ###   ########.fr       */
+/*   Updated: 2026/12/12 14:58:02 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "push_swap.h"
 
-int is_sorted_n(t_list *lst, int n)
+int	is_sorted_n(t_list *lst, int n)
 {
 	while (n-- > 1)
 	{
@@ -21,11 +20,12 @@ int is_sorted_n(t_list *lst, int n)
 	}
 	return (1);
 }
-static void sort_3nodes_acen(t_list **a)
+
+static void	sort_3nodes_acen(t_list **a)
 {
-	int one;
-	int two;
-	int three;
+	int	one;
+	int	two;
+	int	three;
 
 	one = (*a)->index;
 	two = ((*a)->next)->index;
@@ -42,23 +42,24 @@ static void sort_3nodes_acen(t_list **a)
 		sa(*a);
 		ra(a);
 	}
-	else if (one > two && two <three && one < three)
+	else if (one > two && two < three && one < three)
 		sa(*a);
 	else if (one < two && two > three && one > three)
 		rra(a);
 }
-void sort_small_a(t_list **a, int size)
+
+void	sort_small_a(t_list **a, int size)
 {
 	if (size <= 1 || is_sorted_n(*a, size))
-		return;
+		return ;
 	if (size == 2 && (*a)->next && (*a)->index > ((*a)->next)->index)
 	{
 		sort_2nodes(a);
-		return;
+		return ;
 	}
 	else if (size == 3)
 	{
 		sort_3nodes_acen(a);
-		return;
+		return ;
 	}
 }

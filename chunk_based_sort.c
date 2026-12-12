@@ -79,7 +79,7 @@ void	chunk_based(t_list **a, t_list **b)
 		}
 		else if ((*a)->index <= index + chunk_size)
 		{
-			pb(a, b );
+			pb(a, b);
 			index++;
 		}
 		else

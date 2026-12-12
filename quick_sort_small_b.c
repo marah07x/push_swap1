@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   quick_sort_small_b.c                               :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 15:49:54 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/12/11 15:49:54 by marsaleh         ###   ########.fr       */
+/*   Updated: 2026/12/12 14:58:16 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static int is_sorted_desc_n(t_list *lst, int n)
+static int	is_sorted_desc_n(t_list *lst, int n)
 {
 	while (n > 1)
 	{
@@ -24,11 +24,11 @@ static int is_sorted_desc_n(t_list *lst, int n)
 	return (1);
 }
 
-static void sort_3nodes_desc(t_list **b)
+static void	sort_3nodes_desc(t_list **b)
 {
-	int one;
-	int two;
-	int three;
+	int	one;
+	int	two;
+	int	three;
 
 	one = (*b)->index;
 	two = ((*b)->next)->index;
@@ -49,19 +49,20 @@ static void sort_3nodes_desc(t_list **b)
 		sb(*b);
 		rb(b);
 	}
-
 }
-static void sort_2nodes_desc(t_list **b)
+
+static void	sort_2nodes_desc(t_list **b)
 {
 	if (!b || !*b || !(*b)->next)
-		return;
+		return ;
 	if ((*b)->index < (*b)->next->index)
 		sb(*b);
 }
-void sort_small_b(t_list **a, t_list **b, int size)
+
+void	sort_small_b(t_list **a, t_list **b, int size)
 {
 	if (size < 1)
-		return;
+		return ;
 	if (!is_sorted_desc_n(*b, size))
 	{
 		if (size == 2)

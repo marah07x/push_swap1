@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   flags.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marsaleh <marsaleh@student.42amman.com>    +#+  +:+       +#+        */
+/*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 15:00:46 by balsaray          #+#    #+#             */
-/*   Updated: 2026/12/11 16:30:10 by marsaleh         ###   ########.fr       */
+/*   Updated: 2026/12/11 19:25:58 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -78,7 +78,7 @@ void	select_strategy(int strategy, t_list **a, t_list **b)
 	else if (strategy == MEDIUM)
 		chunk_based(a, b);
 	else if (strategy == COMPLEX)
-		chunk_based(a, b);
+		quick_a(a, b, ft_lstsize(*a));
 }
 
 int	adaptive_flags(int strategy, double disorder)

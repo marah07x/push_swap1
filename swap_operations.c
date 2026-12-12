@@ -17,7 +17,7 @@ void	swap(t_list *head)
 	t_list	*one;
 	t_list	*two;
 	void	*tempcon;
-	int 	tempind;
+	int		tempind;
 
 	if (!head || !head->next)
 		return ;
@@ -26,7 +26,7 @@ void	swap(t_list *head)
 	tempcon = one->content;
 	tempind = one->index;
 	one->content = two->content;
-	one->index = two ->index;
+	one->index = two->index;
 	two->content = tempcon;
 	two->index = tempind;
 }

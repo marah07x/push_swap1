@@ -27,7 +27,7 @@ int	is_num(char *input)
 			return (0);
 		i++;
 	}
-	return (1);	
+	return (1);
 }
 
 int	is_duplicate(t_list *a, int value)
