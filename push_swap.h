@@ -6,7 +6,7 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 11:24:19 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/12/11 19:24:40 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/12 16:46:04 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,5 +71,13 @@ void	sort_3nodes(t_list **a);
 int		count_total(void);
 void	print_bench(double disorder, int strategy, int flag);
 int		adaptive_flags(int strategy, double disorder);
-
+int		get_min(t_list *a);
+int		find_target(t_list *a, int rank);
+int		findmax(int a, int b);
+int		calc_cost(int a_pos, int size_a, int b_pos, int size_b);
+int		find_cheapest(t_list *a, t_list *b, int size_a, int size_b);
+void	rotate_up(t_list **a, t_list **b, int a_rotate, int b_rotate);
+void	rotate_down(t_list **a, t_list **b, int a_rotate, int b_rotate);
+void	do_cheapest(t_list **a, t_list **b, int rank);
+void	insertion_sort(t_list **a, t_list **b);
 #endif
