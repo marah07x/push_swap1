@@ -6,9 +6,11 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 15:47:23 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/12/12 14:58:02 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/12 15:10:14 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "push_swap.h"
 
 int	is_sorted_n(t_list *lst, int n)
 {

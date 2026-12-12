@@ -6,7 +6,7 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 15:00:46 by balsaray          #+#    #+#             */
-/*   Updated: 2026/12/11 19:25:58 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/12 16:53:32 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,9 +72,9 @@ void	select_strategy(int strategy, t_list **a, t_list **b)
 	else if (ft_lstsize(*a) == 3)
 		sort_3nodes(a);
 	else if (ft_lstsize(*a) <= 5)
-		selction_sort(a, b);
+		insertion_sort(a, b);
 	else if (strategy == SIMPLE)
-		selction_sort(a, b);
+		insertion_sort(a, b);
 	else if (strategy == MEDIUM)
 		chunk_based(a, b);
 	else if (strategy == COMPLEX)
