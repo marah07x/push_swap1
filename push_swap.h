@@ -6,13 +6,14 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 11:24:19 by marsaleh          #+#    #+#             */
-/*   Updated: 2026/12/12 16:46:04 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/16 13:26:32 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
+# include "get_next_line/get_next_line.h"
 # include "printf/ft_printf.h"
 # include <limits.h>
 
@@ -80,4 +81,6 @@ void	rotate_up(t_list **a, t_list **b, int a_rotate, int b_rotate);
 void	rotate_down(t_list **a, t_list **b, int a_rotate, int b_rotate);
 void	do_cheapest(t_list **a, t_list **b, int rank);
 void	insertion_sort(t_list **a, t_list **b);
+int	swap_push(char *line, t_list **a, t_list **b);
+int	rotations(char *line, t_list **a, t_list **b);
 #endif
