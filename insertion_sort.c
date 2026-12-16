@@ -6,7 +6,7 @@
 /*   By: balsaray <balsaray@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 15:19:37 by balsaray          #+#    #+#             */
-/*   Updated: 2026/12/12 17:27:27 by balsaray         ###   ########.fr       */
+/*   Updated: 2026/12/16 13:24:30 by balsaray         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -81,21 +81,11 @@ void	do_cheapest(t_list **a, t_list **b, int rank)
 	}
 }
 
-void	insertion_sort(t_list **a, t_list **b)
+void	min_to_top(t_list **a)
 {
 	int	pos;
 	int	size;
 
-	while (ft_lstsize(*a) > 3)
-	{
-		pb(a, b);
-	}
-	sort_3nodes(a);
-	while (*b)
-	{
-		do_cheapest(a, b, find_cheapest(*a, *b, ft_lstsize(*a), ft_lstsize(*b)));
-		pa(a, b);
-	}
 	pos = get_min(*a);
 	size = ft_lstsize(*a);
 	while (pos > 0 && pos <= size / 2)
@@ -108,4 +98,20 @@ void	insertion_sort(t_list **a, t_list **b)
 		rra(a);
 		pos++;
 	}
+}
+
+void	insertion_sort(t_list **a, t_list **b)
+{
+	while (ft_lstsize(*a) > 3)
+	{
+		pb(a, b);
+	}
+	sort_3nodes(a);
+	while (*b)
+	{
+		do_cheapest(a, b, find_cheapest(*a, *b, ft_lstsize(*a),
+				ft_lstsize(*b)));
+		pa(a, b);
+	}
+	min_to_top(a);
 }
